@@ -5,6 +5,19 @@ vbotka.freebsd_postinstall 2.10 Release Notes
 .. contents:: Topics
 
 
+2.10.1
+======
+
+Release Summary
+---------------
+
+Major Changes
+-------------
+
+Minor Changes
+-------------
+
+
 2.10.0
 ======
 
