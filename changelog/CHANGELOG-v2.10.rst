@@ -21,6 +21,7 @@ Minor Changes
 
 Bug fix
 -------
+* Fix template login.conf.j2
 
 Breaking Changes / Porting Guide
 --------------------------------
