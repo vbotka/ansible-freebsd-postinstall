@@ -17,6 +17,10 @@ Major Changes
 Minor Changes
 -------------
 
+Bug fix
+-------
+* Add 2.10 to CHANGELOG.md
+
 
 2.10.0
 ======
